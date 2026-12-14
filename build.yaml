@@ -25,9 +25,9 @@ include:
   - board: nice_nano//zmk
     shield: corne_left
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_DISPLAY=y
+    cmake-args: -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_WIDGET_WPM_STATUS=y -DCONFIG_ZMK_WIDGET_BATTERY_STATUS_SHOW_PERCENTAGE=y
     artifact-name: corne_left_oled
   - board: nice_nano//zmk
     shield: corne_right
-    cmake-args: -DCONFIG_ZMK_DISPLAY=y
+    cmake-args: -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_WIDGET_BATTERY_STATUS_SHOW_PERCENTAGE=y
     artifact-name: corne_right_oled

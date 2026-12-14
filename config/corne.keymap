@@ -93,6 +93,7 @@
         tapping-term-ms = <130>; // Global tapping term for hold-taps in this keymap
 
         default_layer_macos { //Layer 0
+            display-name = "Mac";
             // -----------------------------------------------------------------------------------------
             // |  TAB |  Q  |  W  |  E  |  R   |  T   |    |  Y  |  U   |  I  |  O  |  P  | \ |
             // | ESC  |  A  |  S  |  D  |  F   |  G   |    |  H  |  J   |  K  |  L  |  ;  |  '  |
@@ -107,6 +108,7 @@
         };
 
         default_layer_windows { // Layer 1
+            display-name = "Win";
             // -----------------------------------------------------------------------------------------
             // |  TAB |  Q  |  W  |  E  |  R   |  T   |    |  Y  |  U   |  I  |  O  |  P  | \ |
             // | ESC  |  A  |  S  |  D  |  F   |  G   |    |  H  |  J   |  K  |  L  |  ;  |  '  |
@@ -121,6 +123,7 @@
         };
 
         lower_layer { // Layer 2
+            display-name = "Lower";
             // -----------------------------------------------------------------------------------------
             // | TAB  |  !   |   :   |  #  |  ;   |   ?  |   |  @  |  7  |  8  |  9  |  %  |      |
             // | ESC  |  ^   |   =   |  _  |  $   |   * |   |  +  |  4  |  5  |  6  |  `  |      |
@@ -135,6 +138,7 @@
         };
 
         raise_layer { // Layer 3
+            display-name = "Raise";
             // -----------------------------------------------------------------------------------------
             // |  TAB |       | MUTE | VOLDOWN | VOLUP |       |     | HOME | PGDN | PGUP |  END  |     |   |
             // |  ESC | PREV  | NEXT |  STOP   |  PLAY |       |     | LEFT | DOWN |  UP  | RIGHT |     |   |
@@ -149,6 +153,7 @@
         };
 
         fun_layer { // Layer 4
+            display-name = "Fun";
             // -----------------------------------------------------------------------------------------
             // | TAB   |  LEFTCLICK | MOUSEUP   | RIGHTCLICK |       |       |      |      |   F7 |  F8  |  F9  |      |      |
             // | ESC   | MOUSELEFT  | MOUSEDOWN | MOUSERIGHT |       | OUTTG |      |  F12 |   F4 |  F5  |  F6  |  `   |      |
