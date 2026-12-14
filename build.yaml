@@ -13,8 +13,21 @@
 #
 ---
 include:
+  # Typeractive (nice!view)
   - board: nice_nano//zmk
     shield: corne_left nice_view_adapter nice_view
     snippet: studio-rpc-usb-uart
+    artifact-name: corne_left_niceview
   - board: nice_nano//zmk
     shield: corne_right nice_view_adapter nice_view
+    artifact-name: corne_right_niceview
+  # Keebmaker (OLED)
+  - board: nice_nano//zmk
+    shield: corne_left
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_DISPLAY=y
+    artifact-name: corne_left_oled
+  - board: nice_nano//zmk
+    shield: corne_right
+    cmake-args: -DCONFIG_ZMK_DISPLAY=y
+    artifact-name: corne_right_oled
